@@ -10,6 +10,29 @@ O projeto integra **Python, estatística descritiva, modelagem dimensional, DAX 
 
 ---
 
+## O que os dados mostram
+
+Amostra de 3.472 participantes com 60 anos ou mais, nos ciclos 2011-2012 e 2013-2014.
+
+1. **A pontuação média cai com a idade nos seis testes.** No DSST (velocidade de processamento), vai de 49,2 entre 60 e 69 anos para 42,9 entre 70 e 79 e 37,7 a partir dos 80. Na evocação tardia, de 6,33 para 5,58 e 4,41.
+2. **A diferença por escolaridade é maior que a diferença por idade.** No DSST, a média é 25,4 para quem estudou até antes do 9º ano (sistema dos EUA) e 55,6 para quem concluiu a faculdade. A distância aparece também dentro da mesma faixa etária: 27,3 contra 61,6 entre 60 e 69 anos.
+3. **Faltam mais dados justamente entre os mais velhos.** A taxa de registro é de 92,1% entre 60 e 69 anos e de 81,7% a partir dos 80. Comparar as faixas sem considerar isso pode distorcer a leitura.
+4. **O segundo ciclo tem coleta mais completa:** 93,0% das avaliações registradas, contra 86,1% no primeiro. O DSST é o teste com menos registros (86,8%).
+
+Médias por escolaridade no DSST:
+
+| Escolaridade | 60-69 anos | 70-79 anos | 80 anos ou mais |
+|---|---:|---:|---:|
+| Antes do 9º ano | 27,3 | 23,5 | 23,0 |
+| 9º ao 11º ano | 38,1 | 36,7 | 30,7 |
+| Ensino médio completo | 47,7 | 43,0 | 37,5 |
+| Faculdade incompleta ou curso de 2 anos | 54,5 | 48,3 | 40,7 |
+| Faculdade completa | 61,6 | 51,5 | 44,8 |
+
+**Cuidados na leitura:** são médias da amostra, sem os pesos do NHANES, e não representam a população dos Estados Unidos. As diferenças são associações, não causa, e não servem para diagnóstico. Os números foram calculados a partir das tabelas em `dados/tratados/gold/`.
+
+---
+
 ## 1. Objetivos
 
 - Explorar o desempenho cognitivo por características demográficas.
